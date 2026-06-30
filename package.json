@@ -16,9 +16,9 @@
   },
   "homepage": "https://github.com/accurics/terrascan#readme",
   "devDependencies": {
-    "autoprefixer": "^9.8.6",
-    "postcss": "^8.2.13",
-    "postcss-cli": "^7.1.2"
+    "autoprefixer": "^10.5.2",
+    "postcss": "^8.5.16",
+    "postcss-cli": "^11.0.1"
   },
   "dependencies": {
     "lunr": "^2.3.9"
